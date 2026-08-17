@@ -1,0 +1,36 @@
+FreeCell 1.2 - versao aplicativo (Android e iPhone)
+===================================================
+
+O que ha aqui dentro
+  index.html ............. o jogo (identico ao arquivo do computador)
+  sw.js .................. guarda o jogo no aparelho para funcionar sem internet
+  manifest.webmanifest ... nome, cores, icone e atalhos do aplicativo
+  icon-*.png ............. icones da tela de inicio
+
+Publique a pasta inteira em uma hospedagem com HTTPS (GitHub Pages, Cloudflare
+Pages, Netlify). Nao mude os nomes dos arquivos.
+
+ANDROID
+  1. Abra o endereco no Chrome.
+  2. Toque no botao INSTALAR que aparece no proprio jogo. Se ele nao aparecer,
+     use o menu de tres pontos > "Instalar app".
+  3. O Chrome monta um aplicativo de verdade: ele vai para a gaveta de apps,
+     aparece na lista de recentes e nas configuracoes do sistema.
+  4. Abra uma vez com internet; depois disso funciona no modo aviao.
+  Extras do Android: abre em tela cheia (sem barra de status), o botao voltar
+  fecha os paineis em vez de sair do jogo, e segurar o icone oferece o atalho
+  "Jogo aleatorio".
+
+IPHONE
+  1. Abra o endereco no Safari (precisa ser o Safari).
+  2. Compartilhar > "Adicionar a Tela de Inicio".
+  3. Abra o icone uma vez ainda com internet.
+
+COMPUTADOR
+  O freecell.html sozinho ja roda offline com um duplo clique. Se preferir,
+  abra o endereco publicado no Chrome ou no Edge e use o mesmo botao INSTALAR:
+  ele cria o atalho na barra de tarefas sem precisar de linha de comando.
+
+SE VOCE ATUALIZAR O JOGO
+  Reenvie os arquivos alterados, troque o numero em "freecell-v3" na primeira
+  linha do sw.js e use Regras > "Buscar atualizacao" dentro do jogo.
